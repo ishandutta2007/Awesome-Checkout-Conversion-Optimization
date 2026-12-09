@@ -1,30 +1,13 @@
-# Awesome-Checkout-Conversion-Optimization
-
-# Awesome-Checkout-Conversion-Optimization
-
-## Top Checkout Conversion Optimization Tools Ecosystem
-
-
-
-
-
 <div align="center">
 
+![Awesome Checkout Conversion Optimization](assets/banner.svg)
 
-
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-Checkout-Conversion-Optimization?style=flat-square)](https://github.com/ishandutta2007/Awesome-Checkout-Conversion-Optimization/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-Checkout-Conversion-Optimization?style=flat-square)](https://github.com/ishandutta2007/Awesome-Checkout-Conversion-Optimization/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -153,3 +136,47 @@ Below is a detailed comparison of commercial Checkout Conversion Optimization pl
 | **[Primer](https://primer.io)** | **~$425M+ Est. Valuation** ($74M+ raised, Series B; Iconiq/Accel) | 🧩 Unified no-code payment infrastructure and observability layer orchestrating checkout UX, routing, and fallbacks across PSPs. | Unified Checkout SDK, visual payment workflows, multi-PSP cascading retries, Network Tokenization | **From ~$1,500–$2,500+/month** platform fee + **~$0.05–$0.10** per orchestrated transaction | **No permanent free tier**; developer sandbox access and custom enterprise scoping |
 
 | **[Rebuy](https://rebuyengine.com)** | **~$100M+ Est. Valuation** ($17M+ raised, Series A) | 🎯 AI-powered e-commerce personalization, Smart Cart drawer, and in-checkout/post-purchase upsell & cross-sell engine. | AI product recommendations, Smart Cart progress bars, Shopify Checkout Extensions, A/B testing | **$99/month** (Starter up to 1,000 orders/mo; Scale plans from **$249–$749+/month**) | **No permanent free tier**; **21-day free trial** with full access to Smart Cart & checkout extensions |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+Self-hosted, open-source e-commerce engines, payment orchestrators, checkout UIs, and A/B experimentation platforms for teams that want full control over **checkout conversion optimization**, **payment routing**, and **cart abandonment reduction**.
+
+### 🏆 Top Open-Source Repositories (Ranked by Stars)
+
+1. **[Medusa (`medusajs/medusa`)](https://github.com/medusajs/medusa)** <a href="https://github.com/medusajs/medusa/stargazers"><img src="https://img.shields.io/github/stars/medusajs/medusa?style=social&color=white" alt="Medusa Stars"/></a> — 🛒 Modular open-source headless commerce engine with customizable cart, checkout, and multi-region payment workflows.
+2. **[Saleor (`saleor/saleor`)](https://github.com/saleor/saleor)** <a href="https://github.com/saleor/saleor/stargazers"><img src="https://img.shields.io/github/stars/saleor/saleor?style=social&color=white" alt="Saleor Stars"/></a> — ⚡ GraphQL-first, headless e-commerce platform built for high-conversion custom storefronts and multi-currency checkouts.
+3. **[Bagisto (`bagisto/bagisto`)](https://github.com/bagisto/bagisto)** <a href="https://github.com/bagisto/bagisto/stargazers"><img src="https://img.shields.io/github/stars/bagisto/bagisto?style=social&color=white" alt="Bagisto Stars"/></a> — 🛍️ Open-source Laravel e-commerce ecosystem with built-in multi-channel checkout, tax, and payment gateway integrations.
+4. **[Hyperswitch (`juspay/hyperswitch`)](https://github.com/juspay/hyperswitch)** <a href="https://github.com/juspay/hyperswitch/stargazers"><img src="https://img.shields.io/github/stars/juspay/hyperswitch?style=social&color=white" alt="Hyperswitch Stars"/></a> — 🦀 Fast, modular open-source payment switch written in Rust for smart PSP routing, cascading retries, and authorization uplift.
+5. **[Spree Commerce (`spree/spree`)](https://github.com/spree/spree)** <a href="https://github.com/spree/spree/stargazers"><img src="https://img.shields.io/github/stars/spree/spree?style=social&color=white" alt="Spree Stars"/></a> — 💎 Mature open-source headless commerce platform with extensible checkout flows and multi-vendor marketplace support.
+6. **[WooCommerce (`woocommerce/woocommerce`)](https://github.com/woocommerce/woocommerce)** <a href="https://github.com/woocommerce/woocommerce/stargazers"><img src="https://img.shields.io/github/stars/woocommerce/woocommerce?style=social&color=white" alt="WooCommerce Stars"/></a> — 🌐 Customizable open-source WordPress e-commerce platform powering millions of checkouts with block-based checkout UX.
+7. **[GrowthBook (`growthbook/growthbook`)](https://github.com/growthbook/growthbook/stargazers"><img src="https://img.shields.io/github/stars/growthbook/growthbook?style=social&color=white" alt="GrowthBook Stars"/></a> — 🧪 Open-source feature flagging and A/B experimentation platform for testing checkout flows, pricing, and upsell conversion lifts.
+8. **[Vendure (`vendure-ecommerce/vendure`)](https://github.com/vendure-ecommerce/vendure)** <a href="https://github.com/vendure-ecommerce/vendure/stargazers"><img src="https://img.shields.io/github/stars/vendure-ecommerce/vendure?style=social&color=white" alt="Vendure Stars"/></a> — 🧩 TypeScript & NestJS headless commerce framework with customizable checkout state machines and payment plugins.
+9. **[Adyen Web (`adyen/adyen-web`)](https://github.com/adyen/adyen-web)** <a href="https://github.com/adyen/adyen-web/stargazers"><img src="https://img.shields.io/github/stars/adyen/adyen-web?style=social&color=white" alt="Adyen Web Stars"/></a> — 💳 Open-source Web Drop-in and Components library for localized payment methods, 3DS2 authentication, and PCI-compliant checkout UIs.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Checkout-Conversion-Optimization&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Checkout-Conversion-Optimization&Date)
+
+---
+
+## 💖 Support
+
+If you find this curated **Checkout Conversion Optimization** directory helpful, please consider:
+- ⭐ **Starring** this repository to help others discover it.
+- 🔀 **Sharing** it with your e-commerce, product, and FinTech engineering teams.
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Whether you want to add a new **1-click checkout network**, **payment orchestrator**, **upsell engine**, or **open-source commerce project**, please open a Pull Request or Issue.
+
+---
+
+## ⚖️ Disclaimer
+
+Pricing, valuations, market share, and feature details are compiled from publicly available sources and may change over time. Always verify current terms directly with each vendor.
