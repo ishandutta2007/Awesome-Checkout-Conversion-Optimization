@@ -158,16 +158,19 @@ Self-hosted, open-source e-commerce engines, payment orchestrators, checkout UIs
 ---
 
 ## 📈 Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=ishandutta2007/Awesome-Checkout-Conversion-Optimization&type=Date)](https://star-history.com/#ishandutta2007/Awesome-Checkout-Conversion-Optimization&Date)
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Checkout-Conversion-Optimization&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Checkout-Conversion-Optimization&type=date&legend=top-left)
 
 ---
 
 ## 💖 Support
 
-If you find this curated **Checkout Conversion Optimization** directory helpful, please consider:
-- ⭐ **Starring** this repository to help others discover it.
-- 🔀 **Sharing** it with your e-commerce, product, and FinTech engineering teams.
+Thank you for exploring **Awesome Checkout Conversion Optimization**! 🙏
+
+If you find this curated directory helpful, please consider supporting the project:
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** it to customize or contribute your own checkout conversion resources.
+- 🔀 **Share** it with your e-commerce, product, and FinTech engineering teams.
+- ☕ **Buy me a coffee / Sponsor** on the [GitHub Sponsor Dashboard](https://github.com/sponsors/ishandutta2007).
 
 ---
 
